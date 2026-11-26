@@ -1,0 +1,2 @@
+model_checkpoint_path: "ResNet50_weights.h"
+all_model_checkpoint_paths: "ResNet50_weights.h"
